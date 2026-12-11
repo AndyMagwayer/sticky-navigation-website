@@ -60,3 +60,6 @@ The website is deployed using GitHub Pages, which allows for easy hosting and sh
 
 This portfolio website serves as a showcase of my skills, projects, and experiences in the field of software development. It is designed to provide an engaging and informative experience for visitors, allowing them to learn more about me and my work. The website is easily accessible through GitHub Pages and can be further customized and expanded as my portfolio grow
 
+## Navigation labels and destinations
+
+The navigation in [`index.html`](index.html) pairs icon markup with sections identified by names such as `portfolio`, `press`, `shop` and `about`. When changing a destination, check the link target and the matching section ID together. Scroll between targets at both desktop and mobile widths.
