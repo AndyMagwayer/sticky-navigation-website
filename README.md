@@ -1,3 +1,9 @@
+## Check scroll state before and after a click
+
+The navigation script uses independent `scroll` and `click` listeners. Test opening the menu near the top, scrolling down, and then closing it. Repeat in a narrow viewport to catch a mismatch between the menu state and the scroll styling.
+
+**Source to inspect:** [`index.html`](index.html), [`main.css`](main.css), [`script.js`](script.js).
+
 # sticky-navigation-website
 ![Image alt](https://github.com/AndyMagwayer/sticky-navigation-website/blob/main/Screenshot%202023-09-23%20152123.png
 )
