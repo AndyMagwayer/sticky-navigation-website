@@ -60,3 +60,6 @@ The website is deployed using GitHub Pages, which allows for easy hosting and sh
 
 This portfolio website serves as a showcase of my skills, projects, and experiences in the field of software development. It is designed to provide an engaging and informative experience for visitors, allowing them to learn more about me and my work. The website is easily accessible through GitHub Pages and can be further customized and expanded as my portfolio grow
 
+## Unequal sections need actual offsets
+
+[script.js](script.js) estimates a section’s threshold by multiplying its own height by its index and adding the header and navigation heights. That differs from summing the earlier sections when content lengths vary. If customizing the portfolio, test a short section next to a long one and compare active links against their measured positions in the scrolling `main` element.
