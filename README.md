@@ -60,3 +60,7 @@ The website is deployed using GitHub Pages, which allows for easy hosting and sh
 
 This portfolio website serves as a showcase of my skills, projects, and experiences in the field of software development. It is designed to provide an engaging and informative experience for visitors, allowing them to learn more about me and my work. The website is easily accessible through GitHub Pages and can be further customized and expanded as my portfolio grow
 
+
+## Font import placement
+
+[main.css](main.css) puts the Google Fonts `@import` after the universal selector rule. CSS imports after ordinary style rules are invalid. If the heading is rendered with a fallback font, inspect the stylesheet before changing its font-size or spacing; move imports before regular selectors in any future source revision.
