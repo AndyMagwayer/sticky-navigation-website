@@ -60,3 +60,7 @@ The website is deployed using GitHub Pages, which allows for easy hosting and sh
 
 This portfolio website serves as a showcase of my skills, projects, and experiences in the field of software development. It is designed to provide an engaging and informative experience for visitors, allowing them to learn more about me and my work. The website is easily accessible through GitHub Pages and can be further customized and expanded as my portfolio grow
 
+
+## Keep decorative icon failure separate from navigation behavior
+
+The anchors in [index.html](index.html) contain Font Awesome class names, but the entry only links `main.css` and no Font Awesome resources are loaded there. If the words remain visible but the camera, folder or store icon disappears, diagnose that missing dependency before changing scroll handlers. Retain visible labels as a fallback.
