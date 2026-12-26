@@ -60,3 +60,6 @@ The website is deployed using GitHub Pages, which allows for easy hosting and sh
 
 This portfolio website serves as a showcase of my skills, projects, and experiences in the field of software development. It is designed to provide an engaging and informative experience for visitors, allowing them to learn more about me and my work. The website is easily accessible through GitHub Pages and can be further customized and expanded as my portfolio grow
 
+## Check browser history during manual scrolling
+
+[script.js](script.js) updates `window.location.hash` from `navigate()` during manual scrolling. This can add same-document history entries each time the active section changes. Scroll through several sections before using Back; if the intended behavior is one page-level history entry, consider `history.replaceState` for scroll-driven changes separately from explicit anchor clicks.
