@@ -60,3 +60,6 @@ The website is deployed using GitHub Pages, which allows for easy hosting and sh
 
 This portfolio website serves as a showcase of my skills, projects, and experiences in the field of software development. It is designed to provide an engaging and informative experience for visitors, allowing them to learn more about me and my work. The website is easily accessible through GitHub Pages and can be further customized and expanded as my portfolio grow
 
+## Section buttons are static placeholders
+
+The four sections in [index.html](index.html) each contain a generic `Click me!` button with no destination or click handler in [script.js](script.js). The working interaction is the section navigation rather than those buttons. When populating real portfolio content, replace the placeholder controls with specific labeled actions or remove them; verify each action independently of scroll tracking.
