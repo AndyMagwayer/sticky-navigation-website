@@ -60,3 +60,6 @@ The website is deployed using GitHub Pages, which allows for easy hosting and sh
 
 This portfolio website serves as a showcase of my skills, projects, and experiences in the field of software development. It is designed to provide an engaging and informative experience for visitors, allowing them to learn more about me and my work. The website is easily accessible through GitHub Pages and can be further customized and expanded as my portfolio grow
 
+## Adjust section alignment when inserting page elements
+
+[main.css](main.css) alternates content alignment with `section:nth-child(2n) > div` and uses the same child index for right-aligned section text. That index includes the header and navigation siblings, not only sections. Inserting another sibling before the sections changes the alternating pattern; compare the first two section layouts before and after a markup change.
