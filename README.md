@@ -60,3 +60,6 @@ The website is deployed using GitHub Pages, which allows for easy hosting and sh
 
 This portfolio website serves as a showcase of my skills, projects, and experiences in the field of software development. It is designed to provide an engaging and informative experience for visitors, allowing them to learn more about me and my work. The website is easily accessible through GitHub Pages and can be further customized and expanded as my portfolio grow
 
+## Avoid clipping enlarged section copy
+
+[main.css](main.css) sets each section to `height: 100vh` and its inner block to `height: 100%` with 4rem padding. Try enlarged text or a long project summary in a short viewport: content can exceed the section even though the next section remains at its fixed height. If adapting the portfolio, let sections grow to fit their contents and recheck internal scroll navigation.
