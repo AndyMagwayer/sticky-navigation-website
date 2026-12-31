@@ -60,3 +60,6 @@ The website is deployed using GitHub Pages, which allows for easy hosting and sh
 
 This portfolio website serves as a showcase of my skills, projects, and experiences in the field of software development. It is designed to provide an engaging and informative experience for visitors, allowing them to learn more about me and my work. The website is easily accessible through GitHub Pages and can be further customized and expanded as my portfolio grow
 
+## Offer a reduced-motion navigation variant
+
+[main.css](main.css) sets `scroll-behavior: smooth` on `main` and `background-attachment: fixed` on the full-height sections. For viewers who request reduced motion, consider overriding those two effects with `auto` scrolling and ordinary scrolling backgrounds. Check that the section links still reach their targets with the preference enabled.
