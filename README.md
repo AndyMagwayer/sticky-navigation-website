@@ -60,3 +60,6 @@ The website is deployed using GitHub Pages, which allows for easy hosting and sh
 
 This portfolio website serves as a showcase of my skills, projects, and experiences in the field of software development. It is designed to provide an engaging and informative experience for visitors, allowing them to learn more about me and my work. The website is easily accessible through GitHub Pages and can be further customized and expanded as my portfolio grow
 
+## Navigation height has no defined custom property
+
+[main.css](main.css) sets anchor height to `var(--link-height)` but never defines that custom property. The declaration is invalid at computed-value time, so the link height falls back to `auto` rather than a fixed row size. If the sticky bar needs a predictable height, define a suitable value or use a fallback in `var()` and recheck the actual bar height used by [script.js](script.js).
