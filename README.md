@@ -60,3 +60,6 @@ The website is deployed using GitHub Pages, which allows for easy hosting and sh
 
 This portfolio website serves as a showcase of my skills, projects, and experiences in the field of software development. It is designed to provide an engaging and informative experience for visitors, allowing them to learn more about me and my work. The website is easily accessible through GitHub Pages and can be further customized and expanded as my portfolio grow
 
+## Allow the sticky bar to reflow at narrow widths
+
+In [main.css](main.css), the sticky `nav` is a single flex row with 2rem horizontal padding, and its four links each add 1.25rem padding on both sides. The link padding alone occupies 10rem before any labels are measured, and no wrapping or narrow-width rule is declared. At 320px or with enlarged text, inspect whether all four link labels and focus targets remain visible inside the scrolling `main`. A future responsive variant can wrap the navigation or switch to a compact layout; measure the resulting sticky bar height before calculating section positions.
